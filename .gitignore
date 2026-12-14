@@ -1,0 +1,35 @@
+site/
+
+# Ambientes virtuais e cache do Python (Módulos 5 e Extra)
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+
+# Bancos de dados locais e clientes SQL (DBeaver)
+.dbeaver/
+pgdata/
+*.sqlite
+*.db
+
+# IDEs e editores de texto
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Arquivos temporários e de sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+~$*

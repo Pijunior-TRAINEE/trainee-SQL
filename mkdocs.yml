@@ -1,0 +1,50 @@
+site_name: Trainee SQL - Pi Júnior
+site_description: Trainee de SQL e Bancos de Dados Relacionais da diretoria de Projetos da Pi Júnior UFMG
+docs_dir: docs
+theme:
+  name: material
+  language: pt-BR
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+nav:
+  - Início: index.md
+  - Semana 2 - SQL e Bancos de Dados Relacionais:
+      - Visão Geral: semana-02/index.md
+      - "Primeiros Passos em Bancos de Dados e Consultas Básicas": semana-02/modulo-01-primeiros-passos.md
+      - "Resumindo Dados para Análise com Agregações e GROUP BY": semana-02/modulo-02-resumindo-dados.md
+      - "Conectando Múltiplas Tabelas com Chaves e JOIN": semana-02/modulo-03-conectando-tabelas.md
+      - "Criando Tabelas e Manipulando Dados (DDL e DML Básico)": semana-02/modulo-04-criando-estruturas-e-dados.md
+      - "Persistindo Dados Limpos com Python e SQL": semana-02/modulo-05-python-e-sql.md
+      - "Desafio Final: Pipeline Completo Python -> SQL -> Power BI": semana-02/modulo-06-exercicio-final.md
+
+copyright: >
+  Equipe de Projetos — Pi Júnior UFMG
+
+extra:
+  generator: false
+  social:
+    - icon: fontawesome/solid/book
+      link: https://pijunior-ufmg.github.io/pi-lib/
+      name: Pi-Lib (Base de Conhecimento)
+    - icon: fontawesome/solid/globe
+      link: https://www.pijunior.com.br/
+      name: Site Oficial Pi Júnior
+    - icon: fontawesome/brands/instagram
+      link: https://www.instagram.com/pijunior_/
+      name: Instagram @pijunior_
+    - icon: fontawesome/solid/envelope
+      link: mailto:projetos@pijunior.com.br
+      name: E-mail de contato
