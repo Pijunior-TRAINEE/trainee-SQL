@@ -4,7 +4,7 @@ Material didático (MkDocs) e repositório de entregas do Programa de Trainee da
 
 Este repositório concentra a trilha de **SQL e Bancos de Dados Relacionais** (Semana 2), cobrindo consultas analíticas (`SELECT`, `WHERE`, `GROUP BY`, `JOIN`), modelagem básica (`DDL` e `DML`), ambientes containerizados com Docker via terminal e integração ponta a ponta no fluxo **Python -> SQL -> Power BI**.
 
-Acesse o conteúdo formatado online: **[trainee-sql](https://pijunior-trainee.github.io/trainee-sql/).**
+Acesse o conteúdo formatado online: **[trainee-sql](https://pijunior-trainee.github.io/trainee-SQL/).**
 
 ---
 
