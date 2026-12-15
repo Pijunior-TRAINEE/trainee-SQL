@@ -16,7 +16,11 @@ markdown_extensions:
   - toc:
       permalink: true
   - pymdownx.details
-  - pymdownx.superfences
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tasklist:
       custom_checkbox: true
 nav:
@@ -28,7 +32,7 @@ nav:
       - "Conectando Múltiplas Tabelas com Chaves e JOIN": semana-02/modulo-03-conectando-tabelas.md
       - "Criando Tabelas e Manipulando Dados (DDL e DML Básico)": semana-02/modulo-04-criando-estruturas-e-dados.md
       - "Persistindo Dados Limpos com Python e SQL": semana-02/modulo-05-python-e-sql.md
-      - "Desafio Final: Pipeline Completo Python -> SQL -> Power BI": semana-02/modulo-06-exercicio-final.md
+      - "Desafio Final: Pipeline Completo Python, SQL e Visualização": semana-02/modulo-06-exercicio-final.md
 
 copyright: >
   Equipe de Projetos — Pi Júnior UFMG

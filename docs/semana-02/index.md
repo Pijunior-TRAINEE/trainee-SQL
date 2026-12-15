@@ -1,6 +1,6 @@
 # Semanas 2: SQL e Bancos de Dados Relacionais
 
-Este material foi feito para te dar uma base sólida em SQL e PostgreSQL de forma prática. São 5 módulos de leitura e execução de consultas (cerca de 40 minutos cada) e, no final, um desafio prático conectando dados do Python ao Power BI em um fluxo real da Pi Júnior.
+Este material foi feito para te dar uma base sólida em modelagem relacional, SQL e PostgreSQL de forma prática. São 5 módulos de leitura, diagramação e execução de consultas (cerca de 40 minutos cada) e, no final, um desafio prático integrando Python, PostgreSQL e visualização de dados em um fluxo real da Pi Júnior (preparando a base para aplicações com **Streamlit**).
 
 ### Como usar
 
@@ -19,6 +19,6 @@ Este material foi feito para te dar uma base sólida em SQL e PostgreSQL de form
 | **3** | Conectando Múltiplas Tabelas com Chaves e JOIN |
 | **4** | Criando Tabelas e Manipulando Dados (DDL e DML Básico) |
 | **5** | Persistindo Dados Limpos com Python e SQL |
-| **Extra** | Desafio Final: Pipeline Completo Python -> SQL -> Power BI |
+| **Extra** | Desafio Final: Pipeline Completo Python -> SQL -> Vizualização de Dados |
 
 Bora começar?

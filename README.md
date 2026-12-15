@@ -2,7 +2,7 @@
 
 Material didático (MkDocs) e repositório de entregas do Programa de Trainee da diretoria de Projetos da **Pi Júnior UFMG**.
 
-Este repositório concentra a trilha de **SQL e Bancos de Dados Relacionais** (Semana 2), cobrindo consultas analíticas (`SELECT`, `WHERE`, `GROUP BY`, `JOIN`), modelagem básica (`DDL` e `DML`), ambientes containerizados com Docker via terminal e integração ponta a ponta no fluxo **Python -> SQL -> Power BI**.
+Este repositório concentra a trilha de **SQL e Bancos de Dados Relacionais** (Semana 2), cobrindo consultas analíticas (`SELECT`, `WHERE`, `GROUP BY`, `JOIN`), modelagem relacional (DER, `DDL` e `DML`), ambientes containerizados com Docker via terminal e integração ponta a ponta no fluxo **Python -> SQL -> Visualização de Dados** (preparando a base para aplicações com **Streamlit**).
 
 Acesse o conteúdo formatado online: **[trainee-sql](https://pijunior-trainee.github.io/trainee-SQL/).**
 
@@ -80,8 +80,8 @@ Você não deve alterar os arquivos dentro de `docs/` (material didático oficia
 2. Clone o seu fork no seu terminal e crie uma branch específica para o módulo que vai entregar:
 
    ```bash
-   git clone [https://github.com/](https://github.com/)<seu-usuario>/trainee-sql.git
-   cd trainee-sql
+   git clone [https://github.com/](https://github.com/)<seu-usuario>/trainee-SQL.git
+   cd trainee-SQL
    git checkout -b feat/s02-m01-<seu-nome>
    ```
 
@@ -95,7 +95,7 @@ Você não deve alterar os arquivos dentro de `docs/` (material didático oficia
    │   └── nota-<seu-nome>.md             # Nota em Markdown com reflexão e resposta de pesquisa
    ├── src/                               # Scripts SQL (.sql), scripts Python (.py) e requirements.txt
    │   └── .gitkeep                       # Mantenha a pasta mesmo em desafios sem código
-   ├── entregaveis/                       # Artefatos visuais, exports (.pbix, .pdf, .png) ou relatórios
+   ├── entregaveis/                       # Diagramas DER (.png, .mmd) e gráficos/painéis (.png, .html)
    │   └── .gitkeep
    └── README.md                          # Apresentação da entrega, prints e passos para reproduzir
    ```

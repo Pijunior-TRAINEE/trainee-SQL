@@ -6,7 +6,7 @@ tempo_estimado: "40 min"
 pre_requisitos: "Módulos 1 a 4 e noções básicas de Python (pandas)"
 autor: "Danilo Rocha"
 revisor: ""
-atualizado_em: "13/12/2026"
+atualizado_em: "15/12/2026"
 ---
 
 # Persistindo Dados Limpos com Python e SQL
@@ -28,12 +28,12 @@ Na prática, ninguém digita dezenas de `INSERT INTO` à mão. Usamos o **Python
 
 ### Por que importa na Pi Júnior
 
-Este é o elo central da trilha de dados: scripts de **web scraping** ou automação limpam os dados em Python e os salvam no banco relacional para alimentar os **dashboards** do cliente.
+Este é o elo central da trilha de dados: scripts de **web scraping** ou automação limpam os dados em Python e os salvam no banco relacional para alimentar **painéis analíticos e aplicações web (como Streamlit)**.
 
 ### Como se conecta com o resto
 
-- **Vem antes:** Consultas, modelagem de tabelas e manipulação de dados em SQL.
-- **Vem depois:** Desafio final unindo Python, SQL e Power BI.
+- **Vem antes:** Modelagem relacional, consultas e manipulação de dados em SQL.
+- **Vem depois:** Desafio final unindo Python, SQL e visualização de dados.
 
 ### Vocabulário-chave
 
@@ -56,7 +56,14 @@ Este é o elo central da trilha de dados: scripts de **web scraping** ou automa�
 ### Preparação do ambiente
 
 1. No terminal integrado do **VS Code** (`Ctrl + '`), confirme que o container `pi_junior_sql` está rodando (`docker ps`). Se precisar religá-lo, entre em `ambiente/` e rode `docker compose up -d`.
-2. Instale as bibliotecas no seu ambiente Python pelo terminal integrado:
+2. Crie um ambiente virtual (ou ative o ambiente `uv` do repositório) e instale as bibliotecas pelo terminal integrado:
+
+```bash
+python -m venv .venv
+source .venv/bin/activate  # No Windows (PowerShell): .venv\Scripts\Activate.ps1
+pip install pandas sqlalchemy psycopg2-binary
+```
+3. Instale as bibliotecas no seu ambiente Python pelo terminal integrado:
 
 ```bash
 pip install pandas sqlalchemy psycopg2-binary
