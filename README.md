@@ -70,45 +70,32 @@ Execute os comandos `docker compose` sempre dentro da pasta `ambiente/`:
 
 ---
 
-## Como entregar suas atividades (Fluxo de Fork + Pull Request)
+## Como entregar
 
-Você não deve alterar os arquivos dentro de `docs/` (material didático oficial), `ambiente/` ou `dados/`. Todas as suas entregas e resoluções dos desafios abertos devem ficar isoladas dentro da sua pasta pessoal em `entregas/`.
+O passo a passo com prints, o modelo da nota e como é o retorno estão em [**como entregar**](https://pijunior-ufmg.github.io/pi-lib/tools/como-entregar/), na Pi lib. Primeira vez com fork e Pull Request? Faça antes o [pi-treino](https://github.com/Pijunior-TRAINEE/pi-treino).
 
-### Passo a passo
+### Padrão desta trilha
 
-1. Faça um **Fork** deste repositório para a sua conta pessoal do GitHub.
-2. Clone o seu fork no seu terminal e crie uma branch específica para o módulo que vai entregar:
+| Item | Padrão |
+|---|---|
+| Pasta | `entregas/<seu-nome>/modulo-XX/` |
+| Nota | `docs/nota-<seu-nome>.md` |
+| Branch | `feat/s02-mXX-<seu-nome>` (ex.: `m01`, `m05`, `m-extra`) |
+| Commit | `feat(s02-mXX): descrição curta` |
 
-   ```bash
-   git clone [https://github.com/](https://github.com/)<seu-usuario>/trainee-SQL.git
-   cd trainee-SQL
-   git checkout -b feat/s02-m01-<seu-nome>
-   ```
+`<seu-nome>` é `nome-sobrenome`, em minúsculas e sem acentos.
 
-   *(Troque `m01` pelo código do módulo atual, ex.: `m02`, `m05`, `m-extra`)*
+- Altere só a sua pasta em `entregas/`. Nunca mexa em `docs/` (material didático), `ambiente/` ou `dados/`.
+- Mantenha a pasta `src/` mesmo em desafios sem código, com um `.gitkeep`.
 
-3. Crie a estrutura da sua entrega dentro de `entregas/<seu-nome>/modulo-XX/`. Siga a estrutura padrão exigida nos desafios:
-
-   ```text
-   entregas/<seu-nome>/modulo-XX/
-   ├── docs/
-   │   └── nota-<seu-nome>.md             # Nota em Markdown com reflexão e resposta de pesquisa
-   ├── src/                               # Scripts SQL (.sql), scripts Python (.py) e requirements.txt
-   │   └── .gitkeep                       # Mantenha a pasta mesmo em desafios sem código
-   ├── entregaveis/                       # Diagramas DER (.png, .mmd) e gráficos/painéis (.png, .html)
-   │   └── .gitkeep
-   └── README.md                          # Apresentação da entrega, prints e passos para reproduzir
-   ```
-
-4. Commit e Push seguindo o padrão de *Conventional Commits*:
-
-   ```bash
-   git add entregas/<seu-nome>/
-   git commit -m "feat(s02-m01): adiciona entrega do módulo 1 de sql"
-   git push -u origin feat/s02-m01-<seu-nome>
-   ```
-
-5. Abra um **Pull Request** da sua branch para a `main` do repositório oficial da Pi Júnior, preenchendo com cuidado o template automático de PR.
+```text
+entregas/<seu-nome>/modulo-XX/
+├── docs/
+│   └── nota-<seu-nome>.md    # Reflexão e resposta de pesquisa
+├── src/                      # Scripts SQL (.sql), scripts Python (.py) e requirements.txt
+├── entregaveis/              # Diagramas DER (.png, .mmd) e gráficos ou painéis (.png, .html)
+└── README.md                 # Apresentação da entrega, prints e passos para reproduzir
+```
 
 ---
 

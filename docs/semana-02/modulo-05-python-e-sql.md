@@ -157,7 +157,7 @@ Escreva de 3 a 6 linhas na sua nota (seção 5) contendo:
 ### O que entregar
 
 1. Os arquivos `src/ingestao_vendas.py` e `src/requirements.txt`, conforme os critérios de pronto.
-2. Uma nota em Markdown com o modelo abaixo.
+2. Uma nota em Markdown no modelo da Pi lib (veja abaixo).
 
 - **Onde entregar:** no seu fork, dentro da pasta `entregas/<seu-nome>/modulo-05/`, abrindo um Pull Request para o repositório original com título `docs(modulo-05): entrega <seu-nome>`.
 - **Nome do arquivo:** `entregas/<seu-nome>/modulo-05/docs/nota-<seu-nome>.md`
@@ -178,35 +178,8 @@ entregas/<seu-nome>/modulo-05/
 
 ### Modelo da nota
 
-```markdown
-# Persistindo Dados Limpos com Python e SQL: nota de [Seu Nome]
+Use o [modelo da nota](https://pijunior-ufmg.github.io/pi-lib/tools/como-entregar/#3-modelo-da-nota), na Pi lib, com o título `# Persistindo Dados Limpos com Python e SQL: nota de [Seu Nome]`. Ali também estão as dicas de escrita e um exemplo preenchido.
 
-## Contexto
+### Como é o retorno
 
-O que eu precisava resolver, em 2 ou 3 frases.
-
-## O que eu fiz
-
-As decisões principais, na ordem em que aconteceram.
-Inclua trechos de código ou comandos importantes em blocos com a linguagem indicada.
-
-## O que deu errado e como resolvi
-
-Pelo menos um erro, dúvida ou beco sem saída que encontrei, e como saí dele.
-
-## Resposta à pergunta de pesquisa
-
-Minha resposta, com minhas palavras.
-
-**Fontes:**
-
-- [Título da fonte](link)
-
-## Como reproduzir
-
-Passos para outra pessoa conseguir repetir meu resultado.
-
-## Dúvidas que ficaram
-
-O que ainda não está claro para mim.
-```
+Não há nota numérica. Quem corrige olha a **completude** da entrega e deixa **comentários** sobre pontos específicos. Veja [como conferir antes de enviar](https://pijunior-ufmg.github.io/pi-lib/tools/como-entregar/#4-como-e-o-retorno).
